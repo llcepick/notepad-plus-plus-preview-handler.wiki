@@ -18,3 +18,12 @@ This fork is a work-in-progress to use parts of Notepad++ to build a fully funct
 	<customdarkmode>%APPDATA%\Notepad++\themes\SolarizedBlue.xml</customdarkmode>
 </config>
 ```
+
+Plan
+----
+- Some code to be able to read Notepad++ theme files and language files are not BSD - need to get confirmation of use with this plugin.
+- I already have a prototype - however, cannot be distributed/shared due to differing licenses that are incompatible with each other
+- Take the Microsoft Platform SDK Sample - and rewrite a clean-room version of that code minus any code under that license - need code to be BSD license
+- Get the Lexilla and Scintella code compiling as a lib - needed for the load into the Windows File Explorer
+- Contribute some changes required in Scintella that are required to properly handle multiple-monitor-support with different DPI and dark/light mode switching
+- MORE TBD
